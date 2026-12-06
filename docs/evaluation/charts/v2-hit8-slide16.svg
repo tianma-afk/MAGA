@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="864" height="530" viewBox="0 0 864 530">
+<style>text { font-family: "Microsoft YaHei", "PingFang SC", "Segoe UI", sans-serif; }</style>
+<rect x="0" y="0" width="864" height="530" fill="#FFFFFF"/>
+<text x="30" y="42" font-size="23" font-weight="700" fill="#1A2639">四类题目检索命中率对比（Hit@8）</text>
+<text x="30" y="68" font-size="14" fill="#5A6B82">100 题测试集（每类 25 题）· 全书 823 页课件 · Top-8 命中核心课件比例</text>
+<rect x="30" y="88" width="14" height="14" rx="3" fill="#5B9BD5"/>
+<text x="51" y="100" font-size="15" font-weight="600" fill="#334155">标准检索</text>
+<rect x="138" y="88" width="14" height="14" rx="3" fill="#ED7D31"/>
+<text x="159" y="100" font-size="15" font-weight="600" fill="#334155">AI 增强检索</text>
+<rect x="294" y="88" width="14" height="14" rx="3" fill="#0F8B7D"/>
+<text x="315" y="100" font-size="15" font-weight="600" fill="#334155">混合检索</text>
+<line x1="68" y1="456.0" x2="836" y2="456.0" stroke="#94A3B8" stroke-width="1.4"/>
+<text x="58" y="461.0" font-size="13" fill="#64748B" text-anchor="end">0%</text>
+<line x1="68" y1="392.8" x2="836" y2="392.8" stroke="#E2E8F0" stroke-width="1"/>
+<text x="58" y="397.8" font-size="13" fill="#64748B" text-anchor="end">20%</text>
+<line x1="68" y1="329.6" x2="836" y2="329.6" stroke="#E2E8F0" stroke-width="1"/>
+<text x="58" y="334.6" font-size="13" fill="#64748B" text-anchor="end">40%</text>
+<line x1="68" y1="266.4" x2="836" y2="266.4" stroke="#E2E8F0" stroke-width="1"/>
+<text x="58" y="271.4" font-size="13" fill="#64748B" text-anchor="end">60%</text>
+<line x1="68" y1="203.2" x2="836" y2="203.2" stroke="#E2E8F0" stroke-width="1"/>
+<text x="58" y="208.2" font-size="13" fill="#64748B" text-anchor="end">80%</text>
+<line x1="68" y1="140.0" x2="836" y2="140.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="58" y="145.0" font-size="13" fill="#64748B" text-anchor="end">100%</text>
+<line x1="682.4" y1="130" x2="682.4" y2="456" stroke="#CBD5E1" stroke-width="1.4" stroke-dasharray="5 4"/>
+<path d="M84.8,456.0 V157.6 Q84.8,152.6 89.8,152.6 H115.8 Q120.8,152.6 120.8,157.6 V456.0 Z" fill="#5B9BD5"/>
+<text x="102.8" y="144.6" font-size="13.5" font-weight="700" fill="#3A7BB8" text-anchor="middle">96%</text>
+<path d="M126.8,456.0 V157.6 Q126.8,152.6 131.8,152.6 H157.8 Q162.8,152.6 162.8,157.6 V456.0 Z" fill="#ED7D31"/>
+<text x="144.8" y="144.6" font-size="13.5" font-weight="700" fill="#C65D14" text-anchor="middle">96%</text>
+<path d="M168.8,456.0 V145.0 Q168.8,140.0 173.8,140.0 H199.8 Q204.8,140.0 204.8,145.0 V456.0 Z" fill="#0F8B7D"/>
+<text x="186.8" y="132.0" font-size="13.5" font-weight="700" fill="#0B6E63" text-anchor="middle">100%</text>
+<text x="144.8" y="484" font-size="15.5" font-weight="600" fill="#1E293B" text-anchor="middle">英文关键词</text>
+<text x="144.8" y="505" font-size="12.5" fill="#64748B" text-anchor="middle">25 题</text>
+<path d="M238.4,456.0 V322.0 Q238.4,317.0 243.4,317.0 H269.4 Q274.4,317.0 274.4,322.0 V456.0 Z" fill="#5B9BD5"/>
+<text x="256.4" y="309.0" font-size="13.5" font-weight="700" fill="#3A7BB8" text-anchor="middle">44%</text>
+<path d="M280.4,456.0 V182.9 Q280.4,177.9 285.4,177.9 H311.4 Q316.4,177.9 316.4,182.9 V456.0 Z" fill="#ED7D31"/>
+<text x="298.4" y="169.9" font-size="13.5" font-weight="700" fill="#C65D14" text-anchor="middle">88%</text>
+<path d="M322.4,456.0 V157.6 Q322.4,152.6 327.4,152.6 H353.4 Q358.4,152.6 358.4,157.6 V456.0 Z" fill="#0F8B7D"/>
+<text x="340.4" y="144.6" font-size="13.5" font-weight="700" fill="#0B6E63" text-anchor="middle">96%</text>
+<text x="298.4" y="484" font-size="15.5" font-weight="600" fill="#1E293B" text-anchor="middle">中文关键词</text>
+<text x="298.4" y="505" font-size="12.5" fill="#64748B" text-anchor="middle">25 题</text>
+<path d="M392.0,456.0 V271.4 Q392.0,266.4 397.0,266.4 H423.0 Q428.0,266.4 428.0,271.4 V456.0 Z" fill="#5B9BD5"/>
+<text x="410.0" y="258.4" font-size="13.5" font-weight="700" fill="#3A7BB8" text-anchor="middle">60%</text>
+<path d="M434.0,456.0 V195.6 Q434.0,190.6 439.0,190.6 H465.0 Q470.0,190.6 470.0,195.6 V456.0 Z" fill="#ED7D31"/>
+<text x="452.0" y="182.6" font-size="13.5" font-weight="700" fill="#C65D14" text-anchor="middle">84%</text>
+<path d="M476.0,456.0 V220.8 Q476.0,215.8 481.0,215.8 H507.0 Q512.0,215.8 512.0,220.8 V456.0 Z" fill="#0F8B7D"/>
+<text x="494.0" y="207.8" font-size="13.5" font-weight="700" fill="#0B6E63" text-anchor="middle">76%</text>
+<text x="452.0" y="484" font-size="15.5" font-weight="600" fill="#1E293B" text-anchor="middle">英文场景题</text>
+<text x="452.0" y="505" font-size="12.5" fill="#64748B" text-anchor="middle">25 题</text>
+<path d="M545.6,456.0 V309.3 Q545.6,304.3 550.6,304.3 H576.6 Q581.6,304.3 581.6,309.3 V456.0 Z" fill="#5B9BD5"/>
+<text x="563.6" y="296.3" font-size="13.5" font-weight="700" fill="#3A7BB8" text-anchor="middle">48%</text>
+<path d="M587.6,456.0 V170.3 Q587.6,165.3 592.6,165.3 H618.6 Q623.6,165.3 623.6,170.3 V456.0 Z" fill="#ED7D31"/>
+<text x="605.6" y="157.3" font-size="13.5" font-weight="700" fill="#C65D14" text-anchor="middle">92%</text>
+<path d="M629.6,456.0 V170.3 Q629.6,165.3 634.6,165.3 H660.6 Q665.6,165.3 665.6,170.3 V456.0 Z" fill="#0F8B7D"/>
+<text x="647.6" y="157.3" font-size="13.5" font-weight="700" fill="#0B6E63" text-anchor="middle">92%</text>
+<text x="605.6" y="484" font-size="15.5" font-weight="600" fill="#1E293B" text-anchor="middle">中文场景题</text>
+<text x="605.6" y="505" font-size="12.5" fill="#64748B" text-anchor="middle">25 题</text>
+<path d="M699.2,456.0 V265.1 Q699.2,260.1 704.2,260.1 H730.2 Q735.2,260.1 735.2,265.1 V456.0 Z" fill="#5B9BD5"/>
+<text x="717.2" y="252.1" font-size="13.5" font-weight="700" fill="#3A7BB8" text-anchor="middle">62%</text>
+<path d="M741.2,456.0 V176.6 Q741.2,171.6 746.2,171.6 H772.2 Q777.2,171.6 777.2,176.6 V456.0 Z" fill="#ED7D31"/>
+<text x="759.2" y="163.6" font-size="13.5" font-weight="700" fill="#C65D14" text-anchor="middle">90%</text>
+<path d="M783.2,456.0 V173.4 Q783.2,168.4 788.2,168.4 H814.2 Q819.2,168.4 819.2,173.4 V456.0 Z" fill="#0F8B7D"/>
+<text x="801.2" y="160.4" font-size="13.5" font-weight="700" fill="#0B6E63" text-anchor="middle">91%</text>
+<text x="759.2" y="484" font-size="15.5" font-weight="700" fill="#1E293B" text-anchor="middle">全部题目</text>
+<text x="759.2" y="505" font-size="12.5" fill="#64748B" text-anchor="middle">100 题</text>
+</svg>

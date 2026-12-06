@@ -23,7 +23,7 @@ def test_adjudicated_outcomes_keep_business_and_source_failures_visible(
 
     def upstream(request):
         body = json.loads(request.content)
-        planning = body.get('max_tokens') == 1024
+        planning = body.get('max_tokens') == 4096
         calls.append('planner' if planning else 'generation')
         if planning:
             raw = json.dumps(dict(status='ready', intents=[dict(

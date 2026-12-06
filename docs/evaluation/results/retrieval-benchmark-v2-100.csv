@@ -1,0 +1,301 @@
+﻿id,category,concept,strategy,ndcg@8,recall@8,hit@8,aspect@8,full_aspect@8,mrr,fallback,error,planned_queries
+kw-heartbeat-en,english_keyword,heartbeat,baseline,0.9260,0.7500,1.0000,1.0000,1.0000,1.0000,,,
+kw-heartbeat-en,english_keyword,heartbeat,hybrid,0.9260,0.7500,1.0000,1.0000,1.0000,1.0000,,,
+kw-heartbeat-zh,chinese_keyword,heartbeat,baseline,0.6490,0.7500,1.0000,1.0000,1.0000,0.5000,,,
+kw-heartbeat-zh,chinese_keyword,heartbeat,hybrid,0.9260,0.7500,1.0000,1.0000,1.0000,1.0000,,,
+kw-ping_echo-en,english_keyword,ping_echo,baseline,0.5631,0.7500,1.0000,1.0000,1.0000,1.0000,,,
+kw-ping_echo-en,english_keyword,ping_echo,hybrid,0.7438,0.7500,1.0000,1.0000,1.0000,1.0000,,,
+kw-ping_echo-zh,chinese_keyword,ping_echo,baseline,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,,,
+kw-ping_echo-zh,chinese_keyword,ping_echo,hybrid,0.7438,0.7500,1.0000,1.0000,1.0000,1.0000,,,
+kw-active_redundancy-en,english_keyword,active_redundancy,baseline,0.8402,0.5000,1.0000,1.0000,1.0000,1.0000,,,
+kw-active_redundancy-en,english_keyword,active_redundancy,hybrid,0.8402,0.5000,1.0000,1.0000,1.0000,1.0000,,,
+kw-active_redundancy-zh,chinese_keyword,active_redundancy,baseline,0.4201,0.5000,1.0000,1.0000,1.0000,0.3333,,,
+kw-active_redundancy-zh,chinese_keyword,active_redundancy,hybrid,0.8402,0.5000,1.0000,1.0000,1.0000,1.0000,,,
+kw-passive_redundancy-en,english_keyword,passive_redundancy,baseline,0.7144,0.5000,1.0000,1.0000,1.0000,1.0000,,,
+kw-passive_redundancy-en,english_keyword,passive_redundancy,hybrid,0.8402,0.5000,1.0000,1.0000,1.0000,1.0000,,,
+kw-passive_redundancy-zh,chinese_keyword,passive_redundancy,baseline,0.4967,0.5000,1.0000,1.0000,1.0000,0.5000,,,
+kw-passive_redundancy-zh,chinese_keyword,passive_redundancy,hybrid,0.8402,0.5000,1.0000,1.0000,1.0000,1.0000,,,
+kw-rollback-en,english_keyword,rollback,baseline,0.6577,0.2500,1.0000,1.0000,1.0000,1.0000,,,
+kw-rollback-en,english_keyword,rollback,hybrid,0.7358,0.5000,1.0000,1.0000,1.0000,1.0000,,,
+kw-rollback-zh,chinese_keyword,rollback,baseline,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,,,
+kw-rollback-zh,chinese_keyword,rollback,hybrid,0.6577,0.2500,1.0000,1.0000,1.0000,1.0000,,,
+kw-degradation-en,english_keyword,degradation,baseline,0.7262,0.3333,1.0000,1.0000,1.0000,1.0000,,,
+kw-degradation-en,english_keyword,degradation,hybrid,0.7262,0.3333,1.0000,1.0000,1.0000,1.0000,,,
+kw-degradation-zh,chinese_keyword,degradation,baseline,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,,,
+kw-degradation-zh,chinese_keyword,degradation,hybrid,0.7262,0.3333,1.0000,1.0000,1.0000,1.0000,,,
+kw-voting_tmr-en,english_keyword,voting_tmr,baseline,0.5563,0.3333,1.0000,1.0000,1.0000,1.0000,,,
+kw-voting_tmr-en,english_keyword,voting_tmr,hybrid,0.5563,0.3333,1.0000,1.0000,1.0000,1.0000,,,
+kw-voting_tmr-zh,chinese_keyword,voting_tmr,baseline,0.2152,0.3333,1.0000,1.0000,1.0000,0.2000,,,
+kw-voting_tmr-zh,chinese_keyword,voting_tmr,hybrid,0.5563,0.3333,1.0000,1.0000,1.0000,1.0000,,,
+kw-semantic_interoperability-en,english_keyword,semantic_interoperability,baseline,0.9260,0.7500,1.0000,1.0000,1.0000,1.0000,,,
+kw-semantic_interoperability-en,english_keyword,semantic_interoperability,hybrid,0.9833,1.0000,1.0000,1.0000,1.0000,1.0000,,,
+kw-semantic_interoperability-zh,chinese_keyword,semantic_interoperability,baseline,0.9260,0.7500,1.0000,1.0000,1.0000,1.0000,,,
+kw-semantic_interoperability-zh,chinese_keyword,semantic_interoperability,hybrid,0.9833,1.0000,1.0000,1.0000,1.0000,1.0000,,,
+kw-service_discovery-en,english_keyword,service_discovery,baseline,0.3364,0.2500,1.0000,1.0000,1.0000,0.5000,,,
+kw-service_discovery-en,english_keyword,service_discovery,hybrid,0.6557,0.6250,1.0000,1.0000,1.0000,1.0000,,,
+kw-service_discovery-zh,chinese_keyword,service_discovery,baseline,0.1576,0.2500,1.0000,1.0000,1.0000,1.0000,,,
+kw-service_discovery-zh,chinese_keyword,service_discovery,hybrid,0.6557,0.6250,1.0000,1.0000,1.0000,1.0000,,,
+kw-encapsulation-en,english_keyword,encapsulation,baseline,0.6577,0.2500,1.0000,1.0000,1.0000,1.0000,,,
+kw-encapsulation-en,english_keyword,encapsulation,hybrid,0.6577,0.2500,1.0000,1.0000,1.0000,1.0000,,,
+kw-encapsulation-zh,chinese_keyword,encapsulation,baseline,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,,,
+kw-encapsulation-zh,chinese_keyword,encapsulation,hybrid,0.6577,0.2500,1.0000,1.0000,1.0000,1.0000,,,
+kw-defer_binding-en,english_keyword,defer_binding,baseline,0.9260,0.7500,1.0000,1.0000,1.0000,1.0000,,,
+kw-defer_binding-en,english_keyword,defer_binding,hybrid,0.9260,0.7500,1.0000,1.0000,1.0000,1.0000,,,
+kw-defer_binding-zh,chinese_keyword,defer_binding,baseline,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,,,
+kw-defer_binding-zh,chinese_keyword,defer_binding,hybrid,0.9260,0.7500,1.0000,1.0000,1.0000,1.0000,,,
+kw-cohesion_coupling-en,english_keyword,cohesion_coupling,baseline,0.6786,0.4000,1.0000,1.0000,1.0000,1.0000,,,
+kw-cohesion_coupling-en,english_keyword,cohesion_coupling,hybrid,0.8578,0.6000,1.0000,1.0000,1.0000,1.0000,,,
+kw-cohesion_coupling-zh,chinese_keyword,cohesion_coupling,baseline,0.9463,0.8000,1.0000,1.0000,1.0000,1.0000,,,
+kw-cohesion_coupling-zh,chinese_keyword,cohesion_coupling,hybrid,0.7554,0.6000,1.0000,1.0000,1.0000,1.0000,,,
+kw-publish_subscribe-en,english_keyword,publish_subscribe,baseline,0.3256,0.3750,1.0000,1.0000,1.0000,0.3333,,,
+kw-publish_subscribe-en,english_keyword,publish_subscribe,hybrid,0.3804,0.3750,1.0000,1.0000,1.0000,1.0000,,,
+kw-publish_subscribe-zh,chinese_keyword,publish_subscribe,baseline,0.1177,0.1250,1.0000,1.0000,1.0000,0.1667,,,
+kw-publish_subscribe-zh,chinese_keyword,publish_subscribe,hybrid,0.4951,0.3750,1.0000,1.0000,1.0000,1.0000,,,
+kw-increase_concurrency-en,english_keyword,increase_concurrency,baseline,0.3524,0.5000,1.0000,1.0000,1.0000,0.2500,,,
+kw-increase_concurrency-en,english_keyword,increase_concurrency,hybrid,0.8651,0.7500,1.0000,1.0000,1.0000,1.0000,,,
+kw-increase_concurrency-zh,chinese_keyword,increase_concurrency,baseline,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,,,
+kw-increase_concurrency-zh,chinese_keyword,increase_concurrency,hybrid,0.7960,0.5000,1.0000,1.0000,1.0000,1.0000,,,
+kw-data_caching-en,english_keyword,data_caching,baseline,0.2587,0.3333,1.0000,1.0000,1.0000,0.1667,,,
+kw-data_caching-en,english_keyword,data_caching,hybrid,0.7262,0.3333,1.0000,1.0000,1.0000,1.0000,,,
+kw-data_caching-zh,chinese_keyword,data_caching,baseline,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,,,
+kw-data_caching-zh,chinese_keyword,data_caching,hybrid,0.7262,0.3333,1.0000,1.0000,1.0000,1.0000,,,
+kw-task_scheduling-en,english_keyword,task_scheduling,baseline,0.6444,0.5714,1.0000,1.0000,1.0000,1.0000,,,
+kw-task_scheduling-en,english_keyword,task_scheduling,hybrid,0.5320,0.4286,1.0000,1.0000,1.0000,1.0000,,,
+kw-task_scheduling-zh,chinese_keyword,task_scheduling,baseline,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,,,
+kw-task_scheduling-zh,chinese_keyword,task_scheduling,hybrid,0.5849,0.5714,1.0000,1.0000,1.0000,1.0000,,,
+kw-authenticate_authorize-en,english_keyword,authenticate_authorize,baseline,0.9066,0.7500,1.0000,1.0000,1.0000,1.0000,,,
+kw-authenticate_authorize-en,english_keyword,authenticate_authorize,hybrid,0.9925,1.0000,1.0000,1.0000,1.0000,1.0000,,,
+kw-authenticate_authorize-zh,chinese_keyword,authenticate_authorize,baseline,0.5878,0.7500,1.0000,1.0000,1.0000,0.5000,,,
+kw-authenticate_authorize-zh,chinese_keyword,authenticate_authorize,hybrid,0.2259,0.5000,1.0000,1.0000,1.0000,1.0000,,,
+kw-encrypt_data-en,english_keyword,encrypt_data,baseline,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,,,
+kw-encrypt_data-en,english_keyword,encrypt_data,hybrid,0.7268,0.5000,1.0000,1.0000,1.0000,1.0000,,,
+kw-encrypt_data-zh,chinese_keyword,encrypt_data,baseline,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,,,
+kw-encrypt_data-zh,chinese_keyword,encrypt_data,hybrid,0.7268,0.5000,1.0000,1.0000,1.0000,1.0000,,,
+kw-record_playback-en,english_keyword,record_playback,baseline,0.6577,0.2500,1.0000,1.0000,1.0000,1.0000,,,
+kw-record_playback-en,english_keyword,record_playback,hybrid,0.6577,0.2500,1.0000,1.0000,1.0000,1.0000,,,
+kw-record_playback-zh,chinese_keyword,record_playback,baseline,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,,,
+kw-record_playback-zh,chinese_keyword,record_playback,hybrid,0.6577,0.2500,1.0000,1.0000,1.0000,1.0000,,,
+kw-layered_pattern-en,english_keyword,layered_pattern,baseline,0.6466,0.3333,1.0000,1.0000,1.0000,1.0000,,,
+kw-layered_pattern-en,english_keyword,layered_pattern,hybrid,0.5946,0.5000,1.0000,1.0000,1.0000,1.0000,,,
+kw-layered_pattern-zh,chinese_keyword,layered_pattern,baseline,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,,,
+kw-layered_pattern-zh,chinese_keyword,layered_pattern,hybrid,0.3516,0.5000,1.0000,1.0000,1.0000,0.3333,,,
+kw-broker_pattern-en,english_keyword,broker_pattern,baseline,0.9463,0.8000,1.0000,1.0000,1.0000,1.0000,,,
+kw-broker_pattern-en,english_keyword,broker_pattern,hybrid,0.9328,0.8000,1.0000,1.0000,1.0000,1.0000,,,
+kw-broker_pattern-zh,chinese_keyword,broker_pattern,baseline,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,,,
+kw-broker_pattern-zh,chinese_keyword,broker_pattern,hybrid,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,,,
+kw-pipe_and_filter-en,english_keyword,pipe_and_filter,baseline,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,,,
+kw-pipe_and_filter-en,english_keyword,pipe_and_filter,hybrid,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,,,
+kw-pipe_and_filter-zh,chinese_keyword,pipe_and_filter,baseline,0.4693,0.3333,1.0000,1.0000,1.0000,1.0000,,,
+kw-pipe_and_filter-zh,chinese_keyword,pipe_and_filter,hybrid,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,,,
+kw-utility_tree-en,english_keyword,utility_tree,baseline,0.9118,1.0000,1.0000,1.0000,1.0000,1.0000,,,
+kw-utility_tree-en,english_keyword,utility_tree,hybrid,0.9620,1.0000,1.0000,1.0000,1.0000,1.0000,,,
+kw-utility_tree-zh,chinese_keyword,utility_tree,baseline,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,,,
+kw-utility_tree-zh,chinese_keyword,utility_tree,hybrid,0.9620,1.0000,1.0000,1.0000,1.0000,1.0000,,,
+kw-atam-en,english_keyword,atam,baseline,0.8220,0.5000,1.0000,1.0000,1.0000,1.0000,,,
+kw-atam-en,english_keyword,atam,hybrid,0.6492,0.3750,1.0000,1.0000,1.0000,1.0000,,,
+kw-atam-zh,chinese_keyword,atam,baseline,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,,,
+kw-atam-zh,chinese_keyword,atam,hybrid,0.4223,0.3750,1.0000,1.0000,1.0000,1.0000,,,
+kw-container_virtualization-en,english_keyword,container_virtualization,baseline,0.1012,0.2857,1.0000,1.0000,1.0000,0.3333,,,
+kw-container_virtualization-en,english_keyword,container_virtualization,hybrid,0.2204,0.4286,1.0000,1.0000,1.0000,0.3333,,,
+kw-container_virtualization-zh,chinese_keyword,container_virtualization,baseline,0.5136,0.2857,1.0000,1.0000,1.0000,1.0000,,,
+kw-container_virtualization-zh,chinese_keyword,container_virtualization,hybrid,0.3187,0.4286,1.0000,1.0000,1.0000,0.3333,,,
+sc01_campus_ticketing-en,english_scenario,sc01_campus_ticketing,baseline,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,,,
+sc01_campus_ticketing-en,english_scenario,sc01_campus_ticketing,hybrid,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,,,
+sc01_campus_ticketing-zh,chinese_scenario,sc01_campus_ticketing,baseline,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,,,
+sc01_campus_ticketing-zh,chinese_scenario,sc01_campus_ticketing,hybrid,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,,,
+sc02_online_exam-en,english_scenario,sc02_online_exam,baseline,0.0366,0.1111,1.0000,0.3333,0.0000,0.2000,,,
+sc02_online_exam-en,english_scenario,sc02_online_exam,hybrid,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,,,
+sc02_online_exam-zh,chinese_scenario,sc02_online_exam,baseline,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,,,
+sc02_online_exam-zh,chinese_scenario,sc02_online_exam,hybrid,0.0366,0.1111,1.0000,0.3333,0.0000,0.2000,,,
+sc03_hospital_exchange-en,english_scenario,sc03_hospital_exchange,baseline,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,,,
+sc03_hospital_exchange-en,english_scenario,sc03_hospital_exchange,hybrid,0.1085,0.1111,1.0000,0.3333,0.0000,0.1667,,,
+sc03_hospital_exchange-zh,chinese_scenario,sc03_hospital_exchange,baseline,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,,,
+sc03_hospital_exchange-zh,chinese_scenario,sc03_hospital_exchange,hybrid,0.1015,0.1111,1.0000,0.3333,0.0000,1.0000,,,
+sc04_ride_hailing-en,english_scenario,sc04_ride_hailing,baseline,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,,,
+sc04_ride_hailing-en,english_scenario,sc04_ride_hailing,hybrid,0.4496,0.3636,1.0000,0.3333,0.0000,1.0000,,,
+sc04_ride_hailing-zh,chinese_scenario,sc04_ride_hailing,baseline,0.1420,0.1818,1.0000,0.3333,0.0000,1.0000,,,
+sc04_ride_hailing-zh,chinese_scenario,sc04_ride_hailing,hybrid,0.2767,0.2727,1.0000,0.6667,0.0000,1.0000,,,
+sc05_payment_gateway-en,english_scenario,sc05_payment_gateway,baseline,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,,,
+sc05_payment_gateway-en,english_scenario,sc05_payment_gateway,hybrid,0.3046,0.1111,1.0000,0.3333,0.0000,1.0000,,,
+sc05_payment_gateway-zh,chinese_scenario,sc05_payment_gateway,baseline,0.1015,0.1111,1.0000,0.3333,0.0000,0.1429,,,
+sc05_payment_gateway-zh,chinese_scenario,sc05_payment_gateway,hybrid,0.4967,0.2222,1.0000,0.6667,0.0000,1.0000,,,
+sc06_iot_weather_alerts-en,english_scenario,sc06_iot_weather_alerts,baseline,0.1420,0.1250,1.0000,0.3333,0.0000,0.3333,,,
+sc06_iot_weather_alerts-en,english_scenario,sc06_iot_weather_alerts,hybrid,0.3206,0.2500,1.0000,0.3333,0.0000,1.0000,,,
+sc06_iot_weather_alerts-zh,chinese_scenario,sc06_iot_weather_alerts,baseline,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,,,
+sc06_iot_weather_alerts-zh,chinese_scenario,sc06_iot_weather_alerts,hybrid,0.3750,0.3750,1.0000,0.6667,0.0000,0.5000,,,
+sc07_multitenant_cloud-en,english_scenario,sc07_multitenant_cloud,baseline,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,,,
+sc07_multitenant_cloud-en,english_scenario,sc07_multitenant_cloud,hybrid,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,,,
+sc07_multitenant_cloud-zh,chinese_scenario,sc07_multitenant_cloud,baseline,0.6291,0.3636,1.0000,0.6667,0.0000,1.0000,,,
+sc07_multitenant_cloud-zh,chinese_scenario,sc07_multitenant_cloud,hybrid,0.0422,0.0909,1.0000,0.3333,0.0000,0.3333,,,
+sc08_log_analytics_pipeline-en,english_scenario,sc08_log_analytics_pipeline,baseline,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,,,
+sc08_log_analytics_pipeline-en,english_scenario,sc08_log_analytics_pipeline,hybrid,0.1573,0.2857,1.0000,0.5000,0.0000,0.3333,,,
+sc08_log_analytics_pipeline-zh,chinese_scenario,sc08_log_analytics_pipeline,baseline,0.1049,0.1429,1.0000,0.5000,0.0000,1.0000,,,
+sc08_log_analytics_pipeline-zh,chinese_scenario,sc08_log_analytics_pipeline,hybrid,0.6705,0.5714,1.0000,1.0000,1.0000,1.0000,,,
+sc09_flight_control-en,english_scenario,sc09_flight_control,baseline,0.1523,0.1250,1.0000,0.3333,0.0000,0.3333,,,
+sc09_flight_control-en,english_scenario,sc09_flight_control,hybrid,0.3046,0.1250,1.0000,0.3333,0.0000,1.0000,,,
+sc09_flight_control-zh,chinese_scenario,sc09_flight_control,baseline,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,,,
+sc09_flight_control-zh,chinese_scenario,sc09_flight_control,hybrid,0.2701,0.2500,1.0000,0.6667,0.0000,0.3333,,,
+sc10_legacy_monolith-en,english_scenario,sc10_legacy_monolith,baseline,0.0843,0.1111,1.0000,0.5000,0.0000,0.1250,,,
+sc10_legacy_monolith-en,english_scenario,sc10_legacy_monolith,hybrid,0.5555,0.4444,1.0000,1.0000,1.0000,1.0000,,,
+sc10_legacy_monolith-zh,chinese_scenario,sc10_legacy_monolith,baseline,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,,,
+sc10_legacy_monolith-zh,chinese_scenario,sc10_legacy_monolith,hybrid,0.5521,0.4444,1.0000,1.0000,1.0000,1.0000,,,
+sc11_desktop_video_editor-en,english_scenario,sc11_desktop_video_editor,baseline,0.4548,0.5000,1.0000,1.0000,1.0000,0.5000,,,
+sc11_desktop_video_editor-en,english_scenario,sc11_desktop_video_editor,hybrid,0.8209,0.6667,1.0000,1.0000,1.0000,1.0000,,,
+sc11_desktop_video_editor-zh,chinese_scenario,sc11_desktop_video_editor,baseline,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,,,
+sc11_desktop_video_editor-zh,chinese_scenario,sc11_desktop_video_editor,hybrid,0.7565,0.6667,1.0000,1.0000,1.0000,1.0000,,,
+sc12_financial_trading-en,english_scenario,sc12_financial_trading,baseline,0.4941,0.3636,1.0000,1.0000,1.0000,1.0000,,,
+sc12_financial_trading-en,english_scenario,sc12_financial_trading,hybrid,0.4682,0.3636,1.0000,1.0000,1.0000,1.0000,,,
+sc12_financial_trading-zh,chinese_scenario,sc12_financial_trading,baseline,0.2529,0.0909,1.0000,0.3333,0.0000,1.0000,,,
+sc12_financial_trading-zh,chinese_scenario,sc12_financial_trading,hybrid,0.6570,0.5455,1.0000,1.0000,1.0000,1.0000,,,
+sc13_resilience_testing-en,english_scenario,sc13_resilience_testing,baseline,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,,,
+sc13_resilience_testing-en,english_scenario,sc13_resilience_testing,hybrid,0.1985,0.1429,1.0000,0.5000,0.0000,0.5000,,,
+sc13_resilience_testing-zh,chinese_scenario,sc13_resilience_testing,baseline,0.3146,0.1429,1.0000,0.5000,0.0000,1.0000,,,
+sc13_resilience_testing-zh,chinese_scenario,sc13_resilience_testing,hybrid,0.4913,0.4286,1.0000,1.0000,1.0000,0.5000,,,
+sc14_banking_arch_review-en,english_scenario,sc14_banking_arch_review,baseline,0.2672,0.1250,1.0000,0.5000,0.0000,1.0000,,,
+sc14_banking_arch_review-en,english_scenario,sc14_banking_arch_review,hybrid,0.3514,0.2500,1.0000,1.0000,1.0000,1.0000,,,
+sc14_banking_arch_review-zh,chinese_scenario,sc14_banking_arch_review,baseline,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,,,
+sc14_banking_arch_review-zh,chinese_scenario,sc14_banking_arch_review,hybrid,0.3727,0.3750,1.0000,1.0000,1.0000,0.5000,,,
+sc15_agile_conferencing-en,english_scenario,sc15_agile_conferencing,baseline,0.0843,0.1111,1.0000,0.5000,0.0000,0.1429,,,
+sc15_agile_conferencing-en,english_scenario,sc15_agile_conferencing,hybrid,0.5390,0.3333,1.0000,1.0000,1.0000,1.0000,,,
+sc15_agile_conferencing-zh,chinese_scenario,sc15_agile_conferencing,baseline,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,,,
+sc15_agile_conferencing-zh,chinese_scenario,sc15_agile_conferencing,hybrid,0.4462,0.3333,1.0000,1.0000,1.0000,1.0000,,,
+sc16_greenfield_ecommerce-en,english_scenario,sc16_greenfield_ecommerce,baseline,0.4260,0.4444,1.0000,1.0000,1.0000,0.5000,,,
+sc16_greenfield_ecommerce-en,english_scenario,sc16_greenfield_ecommerce,hybrid,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,,,
+sc16_greenfield_ecommerce-zh,chinese_scenario,sc16_greenfield_ecommerce,baseline,0.1420,0.1111,1.0000,0.5000,0.0000,0.3333,,,
+sc16_greenfield_ecommerce-zh,chinese_scenario,sc16_greenfield_ecommerce,hybrid,0.1262,0.2222,1.0000,1.0000,1.0000,0.2000,,,
+sc17_logistics_soa-en,english_scenario,sc17_logistics_soa,baseline,0.5987,0.5000,1.0000,0.5000,0.0000,1.0000,,,
+sc17_logistics_soa-en,english_scenario,sc17_logistics_soa,hybrid,0.6998,0.6250,1.0000,0.5000,0.0000,1.0000,,,
+sc17_logistics_soa-zh,chinese_scenario,sc17_logistics_soa,baseline,0.0896,0.1250,1.0000,0.5000,0.0000,0.1250,,,
+sc17_logistics_soa-zh,chinese_scenario,sc17_logistics_soa,hybrid,0.6193,0.5000,1.0000,0.5000,0.0000,1.0000,,,
+sc18_mobile_edge_app-en,english_scenario,sc18_mobile_edge_app,baseline,0.4775,0.2857,1.0000,0.5000,0.0000,1.0000,,,
+sc18_mobile_edge_app-en,english_scenario,sc18_mobile_edge_app,hybrid,0.5698,0.4286,1.0000,0.5000,0.0000,1.0000,,,
+sc18_mobile_edge_app-zh,chinese_scenario,sc18_mobile_edge_app,baseline,0.1464,0.1429,1.0000,0.5000,0.0000,0.3333,,,
+sc18_mobile_edge_app-zh,chinese_scenario,sc18_mobile_edge_app,hybrid,0.5818,0.4286,1.0000,0.5000,0.0000,1.0000,,,
+sc19_course_registration-en,english_scenario,sc19_course_registration,baseline,0.2672,0.1111,1.0000,0.5000,0.0000,1.0000,,,
+sc19_course_registration-en,english_scenario,sc19_course_registration,hybrid,0.2672,0.1111,1.0000,0.5000,0.0000,1.0000,,,
+sc19_course_registration-zh,chinese_scenario,sc19_course_registration,baseline,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,,,
+sc19_course_registration-zh,chinese_scenario,sc19_course_registration,hybrid,0.2672,0.1111,1.0000,0.5000,0.0000,1.0000,,,
+sc20_telemetry_sdk-en,english_scenario,sc20_telemetry_sdk,baseline,0.3806,0.3750,1.0000,1.0000,1.0000,0.5000,,,
+sc20_telemetry_sdk-en,english_scenario,sc20_telemetry_sdk,hybrid,0.5318,0.3750,1.0000,1.0000,1.0000,1.0000,,,
+sc20_telemetry_sdk-zh,chinese_scenario,sc20_telemetry_sdk,baseline,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,,,
+sc20_telemetry_sdk-zh,chinese_scenario,sc20_telemetry_sdk,hybrid,0.3399,0.3750,1.0000,1.0000,1.0000,0.5000,,,
+sc21_public_api_gateway-en,english_scenario,sc21_public_api_gateway,baseline,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,,,
+sc21_public_api_gateway-en,english_scenario,sc21_public_api_gateway,hybrid,0.6705,0.4286,1.0000,0.5000,0.0000,1.0000,,,
+sc21_public_api_gateway-zh,chinese_scenario,sc21_public_api_gateway,baseline,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,,,
+sc21_public_api_gateway-zh,chinese_scenario,sc21_public_api_gateway,hybrid,0.6349,0.4286,1.0000,0.5000,0.0000,1.0000,,,
+sc22_cloud_failover_health-en,english_scenario,sc22_cloud_failover_health,baseline,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,,,
+sc22_cloud_failover_health-en,english_scenario,sc22_cloud_failover_health,hybrid,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,,,
+sc22_cloud_failover_health-zh,chinese_scenario,sc22_cloud_failover_health,baseline,0.6490,0.3750,1.0000,1.0000,1.0000,1.0000,,,
+sc22_cloud_failover_health-zh,chinese_scenario,sc22_cloud_failover_health,hybrid,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,,,
+sc23_shared_data_portal-en,english_scenario,sc23_shared_data_portal,baseline,0.1322,0.2500,1.0000,1.0000,1.0000,0.1667,,,
+sc23_shared_data_portal-en,english_scenario,sc23_shared_data_portal,hybrid,0.6898,0.6250,1.0000,1.0000,1.0000,1.0000,,,
+sc23_shared_data_portal-zh,chinese_scenario,sc23_shared_data_portal,baseline,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,,,
+sc23_shared_data_portal-zh,chinese_scenario,sc23_shared_data_portal,hybrid,0.8886,0.6250,1.0000,1.0000,1.0000,1.0000,,,
+sc24_autonomous_sensor-en,english_scenario,sc24_autonomous_sensor,baseline,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,,,
+sc24_autonomous_sensor-en,english_scenario,sc24_autonomous_sensor,hybrid,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,,,
+sc24_autonomous_sensor-zh,chinese_scenario,sc24_autonomous_sensor,baseline,0.4632,0.2500,1.0000,0.5000,0.0000,1.0000,,,
+sc24_autonomous_sensor-zh,chinese_scenario,sc24_autonomous_sensor,hybrid,0.4435,0.3750,1.0000,1.0000,1.0000,0.5000,,,
+sc25_serverless_event_mesh-en,english_scenario,sc25_serverless_event_mesh,baseline,0.5309,0.3333,1.0000,0.5000,0.0000,1.0000,,,
+sc25_serverless_event_mesh-en,english_scenario,sc25_serverless_event_mesh,hybrid,0.6459,0.4444,1.0000,1.0000,1.0000,1.0000,,,
+sc25_serverless_event_mesh-zh,chinese_scenario,sc25_serverless_event_mesh,baseline,0.5309,0.3333,1.0000,0.5000,0.0000,1.0000,,,
+sc25_serverless_event_mesh-zh,chinese_scenario,sc25_serverless_event_mesh,hybrid,0.6740,0.5556,1.0000,1.0000,1.0000,1.0000,,,
+kw-heartbeat-en,english_keyword,heartbeat,llm_assisted,0.8944,0.7500,1.0000,1.0000,1.0000,1.0000,False,,heartbeat ping
+kw-heartbeat-zh,chinese_keyword,heartbeat,llm_assisted,0.8269,0.7500,1.0000,1.0000,1.0000,1.0000,False,,heartbeat ping echo
+kw-ping_echo-en,english_keyword,ping_echo,llm_assisted,0.2231,0.5000,1.0000,1.0000,1.0000,0.5000,False,,heartbeat ping echo
+kw-ping_echo-zh,chinese_keyword,ping_echo,llm_assisted,0.2231,0.5000,1.0000,1.0000,1.0000,0.5000,False,,heartbeat ping echo
+kw-active_redundancy-en,english_keyword,active_redundancy,llm_assisted,0.8402,0.5000,1.0000,1.0000,1.0000,1.0000,False,,active redundancy
+kw-active_redundancy-zh,chinese_keyword,active_redundancy,llm_assisted,0.8402,0.5000,1.0000,1.0000,1.0000,1.0000,False,,active redundancy
+kw-passive_redundancy-en,english_keyword,passive_redundancy,llm_assisted,0.7144,0.5000,1.0000,1.0000,1.0000,1.0000,False,,passive redundancy
+kw-passive_redundancy-zh,chinese_keyword,passive_redundancy,llm_assisted,0.7144,0.5000,1.0000,1.0000,1.0000,1.0000,False,,passive redundancy
+kw-rollback-en,english_keyword,rollback,llm_assisted,0.6577,0.2500,1.0000,1.0000,1.0000,1.0000,False,,rollback
+kw-rollback-zh,chinese_keyword,rollback,llm_assisted,0.6577,0.2500,1.0000,1.0000,1.0000,1.0000,False,,rollback
+kw-degradation-en,english_keyword,degradation,llm_assisted,0.7262,0.3333,1.0000,1.0000,1.0000,1.0000,False,,graceful degradation fallback
+kw-degradation-zh,chinese_keyword,degradation,llm_assisted,0.7262,0.3333,1.0000,1.0000,1.0000,1.0000,False,,graceful degradation
+kw-voting_tmr-en,english_keyword,voting_tmr,llm_assisted,0.5563,0.3333,1.0000,1.0000,1.0000,1.0000,False,,triple modular redundancy voting
+kw-voting_tmr-zh,chinese_keyword,voting_tmr,llm_assisted,0.5563,0.3333,1.0000,1.0000,1.0000,1.0000,False,,TMR voting
+kw-semantic_interoperability-en,english_keyword,semantic_interoperability,llm_assisted,0.9260,0.7500,1.0000,1.0000,1.0000,1.0000,False,,semantic interoperability
+kw-semantic_interoperability-zh,chinese_keyword,semantic_interoperability,llm_assisted,0.9260,0.7500,1.0000,1.0000,1.0000,1.0000,False,,semantic interoperability
+kw-service_discovery-en,english_keyword,service_discovery,llm_assisted,0.3364,0.2500,1.0000,1.0000,1.0000,0.5000,False,,service discovery
+kw-service_discovery-zh,chinese_keyword,service_discovery,llm_assisted,0.3364,0.2500,1.0000,1.0000,1.0000,0.5000,False,,service discovery
+kw-encapsulation-en,english_keyword,encapsulation,llm_assisted,0.4149,0.2500,1.0000,1.0000,1.0000,0.5000,False,,encapsulation
+kw-encapsulation-zh,chinese_keyword,encapsulation,llm_assisted,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,False,,information hiding encapsulation
+kw-defer_binding-en,english_keyword,defer_binding,llm_assisted,0.9260,0.7500,1.0000,1.0000,1.0000,1.0000,False,,defer binding
+kw-defer_binding-zh,chinese_keyword,defer_binding,llm_assisted,0.7543,0.7500,1.0000,1.0000,1.0000,1.0000,False,,late binding
+kw-cohesion_coupling-en,english_keyword,cohesion_coupling,llm_assisted,0.6786,0.4000,1.0000,1.0000,1.0000,1.0000,False,,increase cohesion
+kw-cohesion_coupling-zh,chinese_keyword,cohesion_coupling,llm_assisted,0.7479,0.6000,1.0000,1.0000,1.0000,1.0000,False,,high cohesion low coupling
+kw-publish_subscribe-en,english_keyword,publish_subscribe,llm_assisted,0.3256,0.3750,1.0000,1.0000,1.0000,0.3333,False,,publish subscribe
+kw-publish_subscribe-zh,chinese_keyword,publish_subscribe,llm_assisted,0.3256,0.3750,1.0000,1.0000,1.0000,0.3333,False,,publish subscribe
+kw-increase_concurrency-en,english_keyword,increase_concurrency,llm_assisted,0.3524,0.5000,1.0000,1.0000,1.0000,0.2500,False,,increase concurrency
+kw-increase_concurrency-zh,chinese_keyword,increase_concurrency,llm_assisted,0.3524,0.5000,1.0000,1.0000,1.0000,0.2500,False,,increase concurrency
+kw-data_caching-en,english_keyword,data_caching,llm_assisted,0.2587,0.3333,1.0000,1.0000,1.0000,0.1667,False,,data caching
+kw-data_caching-zh,chinese_keyword,data_caching,llm_assisted,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,False,,cache 缓存
+kw-task_scheduling-en,english_keyword,task_scheduling,llm_assisted,0.6444,0.5714,1.0000,1.0000,1.0000,1.0000,False,,task scheduling
+kw-task_scheduling-zh,chinese_keyword,task_scheduling,llm_assisted,0.5364,0.4286,1.0000,1.0000,1.0000,1.0000,False,,task scheduling priority queue
+kw-authenticate_authorize-en,english_keyword,authenticate_authorize,llm_assisted,0.5545,0.7500,1.0000,1.0000,1.0000,1.0000,False,,authentication authorization
+kw-authenticate_authorize-zh,chinese_keyword,authenticate_authorize,llm_assisted,0.5269,0.7500,1.0000,1.0000,1.0000,1.0000,False,,authentication authorization
+kw-encrypt_data-en,english_keyword,encrypt_data,llm_assisted,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,False,,encrypt data
+kw-encrypt_data-zh,chinese_keyword,encrypt_data,llm_assisted,0.2544,0.2500,1.0000,1.0000,1.0000,0.2000,False,,data encryption
+kw-record_playback-en,english_keyword,record_playback,llm_assisted,0.6577,0.2500,1.0000,1.0000,1.0000,1.0000,False,,record playback
+kw-record_playback-zh,chinese_keyword,record_playback,llm_assisted,0.6577,0.2500,1.0000,1.0000,1.0000,1.0000,False,,record replay
+kw-layered_pattern-en,english_keyword,layered_pattern,llm_assisted,0.6466,0.3333,1.0000,1.0000,1.0000,1.0000,False,,layered pattern
+kw-layered_pattern-zh,chinese_keyword,layered_pattern,llm_assisted,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,False,,layered architecture pattern
+kw-broker_pattern-en,english_keyword,broker_pattern,llm_assisted,0.9463,0.8000,1.0000,1.0000,1.0000,1.0000,False,,broker pattern
+kw-broker_pattern-zh,chinese_keyword,broker_pattern,llm_assisted,0.1387,0.2000,1.0000,1.0000,1.0000,0.1429,False,,proxy pattern
+kw-pipe_and_filter-en,english_keyword,pipe_and_filter,llm_assisted,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,False,,pipe and filter
+kw-pipe_and_filter-zh,chinese_keyword,pipe_and_filter,llm_assisted,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,False,,pipe filter
+kw-utility_tree-en,english_keyword,utility_tree,llm_assisted,0.9118,1.0000,1.0000,1.0000,1.0000,1.0000,False,,utility tree
+kw-utility_tree-zh,chinese_keyword,utility_tree,llm_assisted,0.9118,1.0000,1.0000,1.0000,1.0000,1.0000,False,,utility tree
+kw-atam-en,english_keyword,atam,llm_assisted,0.8220,0.5000,1.0000,1.0000,1.0000,1.0000,False,,ATAM
+kw-atam-zh,chinese_keyword,atam,llm_assisted,0.7483,0.5000,1.0000,1.0000,1.0000,1.0000,False,,ATAM tradeoff sensitivity
+kw-container_virtualization-en,english_keyword,container_virtualization,llm_assisted,0.1012,0.2857,1.0000,1.0000,1.0000,0.3333,False,,container virtual machine hypervisor
+kw-container_virtualization-zh,chinese_keyword,container_virtualization,llm_assisted,0.5136,0.2857,1.0000,1.0000,1.0000,1.0000,False,,container 容器虚拟化
+sc01_campus_ticketing-en,english_scenario,sc01_campus_ticketing,llm_assisted,0.1099,0.1000,1.0000,0.3333,0.0000,0.2000,False,,increase concurrency caching | active redundancy failover | low coupling publish subscribe
+sc01_campus_ticketing-zh,chinese_scenario,sc01_campus_ticketing,llm_assisted,0.1099,0.1000,1.0000,0.3333,0.0000,0.2000,False,,increase concurrency | active redundancy failover | publish subscribe
+sc02_online_exam-en,english_scenario,sc02_online_exam,llm_assisted,0.1792,0.1111,1.0000,0.3333,0.0000,0.5000,False,,multifactor authentication access control | transaction rollback checkpoint recovery | autoscaling load balancing rate limiting
+sc02_online_exam-zh,chinese_scenario,sc02_online_exam,llm_assisted,0.2091,0.2222,1.0000,0.3333,0.0000,0.5000,False,,authentication authorization access control | transaction rollback | load balancing rate limiting
+sc03_hospital_exchange-en,english_scenario,sc03_hospital_exchange,llm_assisted,0.1523,0.1111,1.0000,0.3333,0.0000,0.3333,False,,canonical data model | service discovery | transport encryption
+sc03_hospital_exchange-zh,chinese_scenario,sc03_hospital_exchange,llm_assisted,0.1523,0.1111,1.0000,0.3333,0.0000,0.3333,False,,service discovery adapter | canonical data model | encryption in transit
+sc04_ride_hailing-en,english_scenario,sc04_ride_hailing,llm_assisted,0.3364,0.2727,1.0000,0.6667,0.0000,0.5000,False,,service discovery | heartbeat ping health checks | priority scheduling
+sc04_ride_hailing-zh,chinese_scenario,sc04_ride_hailing,llm_assisted,0.3364,0.2727,1.0000,0.6667,0.0000,0.5000,False,,service discovery registry | heartbeat liveness detection | priority scheduling preemption
+sc05_payment_gateway-en,english_scenario,sc05_payment_gateway,llm_assisted,0.5076,0.4444,1.0000,1.0000,1.0000,0.5000,False,,abstract common interface | retry rollback | message authentication integrity
+sc05_payment_gateway-zh,chinese_scenario,sc05_payment_gateway,llm_assisted,0.5076,0.4444,1.0000,1.0000,1.0000,1.0000,False,,low coupling encapsulation | retry rollback | message integrity
+sc06_iot_weather_alerts-en,english_scenario,sc06_iot_weather_alerts,llm_assisted,0.4597,0.3750,1.0000,0.6667,0.0000,1.0000,False,,publish subscribe | load shedding | graceful degradation
+sc06_iot_weather_alerts-zh,chinese_scenario,sc06_iot_weather_alerts,llm_assisted,0.5696,0.5000,1.0000,1.0000,1.0000,1.0000,False,,publish subscribe | reduce sampling frequency | graceful degradation
+sc07_multitenant_cloud-en,english_scenario,sc07_multitenant_cloud,llm_assisted,0.1265,0.0909,1.0000,0.3333,0.0000,0.3333,False,,container isolation | load balancer autoscaling stateless | hedged requests
+sc07_multitenant_cloud-zh,chinese_scenario,sc07_multitenant_cloud,llm_assisted,0.2354,0.1818,1.0000,0.6667,0.0000,0.3333,False,,container namespace isolation | stateless autoscaling load balancer | hedged requests
+sc08_log_analytics_pipeline-en,english_scenario,sc08_log_analytics_pipeline,llm_assisted,0.5537,0.4286,1.0000,1.0000,1.0000,1.0000,False,,pipes and filters | MapReduce data locality
+sc08_log_analytics_pipeline-zh,chinese_scenario,sc08_log_analytics_pipeline,llm_assisted,0.7110,0.5714,1.0000,1.0000,1.0000,1.0000,False,,pipeline filter | MapReduce data locality
+sc09_flight_control-en,english_scenario,sc09_flight_control,llm_assisted,0.4998,0.3750,1.0000,0.6667,0.0000,1.0000,False,,redundant sensor voting | hot standby failover | earliest deadline first
+sc09_flight_control-zh,chinese_scenario,sc09_flight_control,llm_assisted,0.3952,0.3750,1.0000,0.6667,0.0000,1.0000,False,,hot standby failover | majority voting | real time scheduling
+sc10_legacy_monolith-en,english_scenario,sc10_legacy_monolith,llm_assisted,0.2672,0.1111,1.0000,0.5000,0.0000,1.0000,False,,high cohesion low coupling | layered architecture proxy
+sc10_legacy_monolith-zh,chinese_scenario,sc10_legacy_monolith,llm_assisted,0.2672,0.1111,1.0000,0.5000,0.0000,1.0000,False,,modular decomposition high cohesion | layered architecture | proxy pattern
+sc11_desktop_video_editor-en,english_scenario,sc11_desktop_video_editor,llm_assisted,0.2057,0.1667,1.0000,0.5000,0.0000,0.5000,False,,low coupling encapsulation | pause resume undo
+sc11_desktop_video_editor-zh,chinese_scenario,sc11_desktop_video_editor,llm_assisted,0.4347,0.5000,1.0000,1.0000,1.0000,0.5000,False,,low coupling separation of concerns | cancel pause resume | undo task model
+sc12_financial_trading-en,english_scenario,sc12_financial_trading,llm_assisted,0.0326,0.0909,1.0000,0.3333,0.0000,0.2000,False,,low latency scheduling | intrusion detection account revocation | optimistic concurrency control
+sc12_financial_trading-zh,chinese_scenario,sc12_financial_trading,llm_assisted,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,False,,reduce contention increase concurrency | intrusion detection authorization revocation | optimistic concurrency control locking
+sc13_resilience_testing-en,english_scenario,sc13_resilience_testing,llm_assisted,0.6075,0.4286,1.0000,1.0000,1.0000,1.0000,False,,record replay sandbox | chaos engineering fault injection
+sc13_resilience_testing-zh,chinese_scenario,sc13_resilience_testing,llm_assisted,0.6075,0.4286,1.0000,1.0000,1.0000,1.0000,False,,record replay sandbox | chaos engineering fault injection
+sc14_banking_arch_review-en,english_scenario,sc14_banking_arch_review,llm_assisted,0.2719,0.2500,1.0000,1.0000,1.0000,0.5000,False,,quality attribute scenarios QAW | ATAM sensitivity points tradeoffs
+sc14_banking_arch_review-zh,chinese_scenario,sc14_banking_arch_review,llm_assisted,0.6989,0.6250,1.0000,1.0000,1.0000,1.0000,False,,quality attribute workshop utility tree | ATAM sensitivity tradeoff risk
+sc15_agile_conferencing-en,english_scenario,sc15_agile_conferencing,llm_assisted,0.2017,0.2222,1.0000,0.5000,0.0000,0.5000,False,,architectural spikes risk driven documentation | analytic queuing low latency | hot standby active redundancy
+sc15_agile_conferencing-zh,chinese_scenario,sc15_agile_conferencing,llm_assisted,0.0422,0.1111,1.0000,0.5000,0.0000,0.3333,False,,agile architecture architectural exploration | queueing theory latency | active passive redundancy
+sc16_greenfield_ecommerce-en,english_scenario,sc16_greenfield_ecommerce,llm_assisted,0.3212,0.2222,1.0000,1.0000,1.0000,0.5000,False,,quality attribute scenarios utility tree | ADD generate test
+sc16_greenfield_ecommerce-zh,chinese_scenario,sc16_greenfield_ecommerce,llm_assisted,0.3212,0.2222,1.0000,1.0000,1.0000,0.5000,False,,quality attribute scenarios utility tree | attribute driven design iterative decomposition
+sc17_logistics_soa-en,english_scenario,sc17_logistics_soa,llm_assisted,0.6852,0.6250,1.0000,1.0000,1.0000,1.0000,False,,SOAP REST adapter | late binding | enterprise service bus
+sc17_logistics_soa-zh,chinese_scenario,sc17_logistics_soa,llm_assisted,0.6771,0.6250,1.0000,1.0000,1.0000,1.0000,False,,service orchestration enterprise service bus | late binding dynamic routing
+sc18_mobile_edge_app-en,english_scenario,sc18_mobile_edge_app,llm_assisted,0.2019,0.2857,1.0000,0.5000,0.0000,0.1667,False,,energy aware scheduling | write ahead logging | edge cache offloading
+sc18_mobile_edge_app-zh,chinese_scenario,sc18_mobile_edge_app,llm_assisted,0.2507,0.2857,1.0000,0.5000,0.0000,0.3333,False,,crash recovery | energy aware scheduling | cache load balancing
+sc19_course_registration-en,english_scenario,sc19_course_registration,llm_assisted,0.0843,0.1111,1.0000,0.5000,0.0000,0.1250,False,,caching increase concurrency | warm standby failover | layered MVC decoupling
+sc19_course_registration-zh,chinese_scenario,sc19_course_registration,llm_assisted,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,False,,layered MVC | cache replica concurrency | warm standby redundancy
+sc20_telemetry_sdk-en,english_scenario,sc20_telemetry_sdk,llm_assisted,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,False,,high cohesion low coupling | deterministic tests
+sc20_telemetry_sdk-zh,chinese_scenario,sc20_telemetry_sdk,llm_assisted,0.4357,0.2500,1.0000,0.5000,0.0000,1.0000,False,,architecture implementation code templates | dependency inversion low coupling | record replay sandbox
+sc21_public_api_gateway-en,english_scenario,sc21_public_api_gateway,llm_assisted,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,False,,intrusion detection signature | least privilege | rate limiting throttling
+sc21_public_api_gateway-zh,chinese_scenario,sc21_public_api_gateway,llm_assisted,0.1355,0.1429,1.0000,0.5000,0.0000,0.2500,False,,intrusion detection access control | rate limiting priority
+sc22_cloud_failover_health-en,english_scenario,sc22_cloud_failover_health,llm_assisted,0.1015,0.1250,1.0000,0.5000,0.0000,1.0000,False,,active health check heartbeat | stateless instance replacement | dynamic reconfiguration failover
+sc22_cloud_failover_health-zh,chinese_scenario,sc22_cloud_failover_health,llm_assisted,0.1015,0.1250,1.0000,0.5000,0.0000,1.0000,False,,active health check heartbeat | stateless service design | failover dynamic reassignment
+sc23_shared_data_portal-en,english_scenario,sc23_shared_data_portal,llm_assisted,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,False,,publish subscribe broker | increase concurrency cache replication
+sc23_shared_data_portal-zh,chinese_scenario,sc23_shared_data_portal,llm_assisted,0.7397,0.6250,1.0000,1.0000,1.0000,1.0000,False,,shared repository | caching replication
+sc24_autonomous_sensor-en,english_scenario,sc24_autonomous_sensor,llm_assisted,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,False,,layered architecture | real time scheduling | sensor validation voting
+sc24_autonomous_sensor-zh,chinese_scenario,sc24_autonomous_sensor,llm_assisted,0.2108,0.2500,1.0000,1.0000,1.0000,0.5000,False,,periodic task scheduling | predictive maintenance anomaly detection | sensor voting fault masking
+sc25_serverless_event_mesh-en,english_scenario,sc25_serverless_event_mesh,llm_assisted,0.5200,0.3333,1.0000,1.0000,1.0000,1.0000,False,,container 容器 | publish subscribe event filtering
+sc25_serverless_event_mesh-zh,chinese_scenario,sc25_serverless_event_mesh,llm_assisted,0.0281,0.1111,1.0000,0.5000,0.0000,0.1250,False,,container cold start | publish subscribe | dynamic allocation FaaS

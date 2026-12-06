@@ -139,7 +139,9 @@ def test_real_books():
     module = importlib.import_module("server.main")
     client = TestClient(module.create_app())
     chapters = client.get("/api/chapters").json()
-    assert [c["slideCount"] for c in chapters] == [85, 22, 32, 39, 41, 62, 59]
+    assert [c["slideCount"] for c in chapters] == [
+        85, 22, 32, 39, 41, 62, 59, 37, 27, 18, 10, 97, 15, 24, 41, 52, 14, 33, 115
+    ]
     assert "Availability" in chapters[3]["title"]
 
 

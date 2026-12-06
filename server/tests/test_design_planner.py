@@ -101,7 +101,7 @@ def test_normal(setup, configured):
     before = REQUEST.model_dump()
     def handler(req):
         body = json.loads(req.content)
-        assert body["max_tokens"] == 1024
+        assert body["max_tokens"] == 4096
         assert body["temperature"] == 0
         return httpx.Response(200, json={"model": "actual-mock",
             "usage": {"prompt_tokens": 20, "completion_tokens": 12},

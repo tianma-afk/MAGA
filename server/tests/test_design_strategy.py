@@ -38,7 +38,7 @@ def test_three_stage_api_dispatch_and_public_metadata(setup,monkeypatch,index,st
     def handler(request):
         body=json.loads(request.content)
         calls.append(body)
-        if body.get('max_tokens')==1024:
+        if body.get('max_tokens')==4096:
             fields=json.loads(body['messages'][-1]['content'])
             assert 'retrievalStrategy' not in fields
             return httpx.Response(200,json={'choices':[{'message':{'content':json.dumps({
@@ -76,7 +76,7 @@ def test_planner_failure_falls_back_and_still_generates(setup,monkeypatch,failur
     def handler(request):
         body=json.loads(request.content)
         calls.append(body)
-        if body.get('max_tokens')==1024:
+        if body.get('max_tokens')==4096:
             if failure=='timeout': raise httpx.ReadTimeout('sensitive-upstream')
             if failure=='http': return httpx.Response(503,text='sensitive-upstream')
             return httpx.Response(200,json={'choices':[{'message':{'content':'{invalid'}}]})
@@ -98,7 +98,7 @@ def test_request_control_cannot_be_used_as_planning_evidence():
     request=DesignScenarioRequest(title='x',scenario='y',retrievalStrategy='llm_assisted')
     raw=json.dumps({'status':'ready','intents':[{'concept':'availability','query':'availability','evidence':'llm_assisted'}]})
     with pytest.raises(ValueError): validate_plan(raw,request)
-    assert PROMPT_HASH=='920b836978fea8455fce4463861410c72585364928576173f30f5524c832b8b6'
+    assert PROMPT_HASH=='d30fafe1a86c713cb51790c1cca441f24c1f9a5812b483cddda7b0996359238c'
 
 
 @pytest.mark.parametrize('index',[0,1,2])
@@ -119,7 +119,7 @@ def test_planning_fallback_does_not_mask_final_generation_failure(setup,monkeypa
     def handler(request):
         body=json.loads(request.content)
         calls.append(body)
-        if body.get('max_tokens')==1024:
+        if body.get('max_tokens')==4096:
             return httpx.Response(200,json={'choices':[{'message':{'content':'bad json'}}]})
         return httpx.Response(500,text='sensitive-provider-text')
     configure_ai(app,monkeypatch,handler)
